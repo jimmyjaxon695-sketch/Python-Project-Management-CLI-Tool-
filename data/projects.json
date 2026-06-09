@@ -1,0 +1,41 @@
+{
+  "users": {
+    "Alice": {
+      "name": "Alice",
+      "email": "alice@dev.io",
+      "role": "admin",
+      "created_at": "2026-06-09T08:58:46.240427",
+      "projects": [
+        "My App"
+      ]
+    }
+  },
+  "projects": {
+    "My App": {
+      "title": "My App",
+      "description": "A cool app",
+      "owner": "Alice",
+      "status": "active",
+      "contributors": [],
+      "tasks": [
+        {
+          "title": "Setup repo",
+          "description": "",
+          "status": "done",
+          "assignee": "Alice",
+          "due_date": "2025-12-01",
+          "created_at": "2026-06-09T09:01:28.034341"
+        },
+        {
+          "title": "Write tests",
+          "description": "",
+          "status": "todo",
+          "assignee": "Alice",
+          "due_date": "",
+          "created_at": "2026-06-09T09:01:52.779003"
+        }
+      ],
+      "created_at": "2026-06-09T09:01:00.899756"
+    }
+  }
+}
